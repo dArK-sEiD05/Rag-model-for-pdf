@@ -1,0 +1,68 @@
+SUMMARY
+ACCOMPLISHMENTS EDUCATION
+SKILLS
+CERTIFICATIONSChennai,Tamil Nadu,Indiasuryadev5809@gmail.com+91 8838226374
+R G SURYA DEV
+As a dedicated student, I approach problem-solving with a quantitative mindset,
+demonstrating resilience in pursuing my passion for developing full stack applications and
+machine learning projects, which align with my interests.
+Won 1st place at MAKE A THON 5.0 Hackathon held at Sri
+Venkateshwara college of Engineering.
+Won the Smart India Hackathon at the college lev
+---
+el, held
+at Sri Venkateshwara College of Engineering.
+Full Stack Delivery website
+ 
+Built a Custom LLM from Scratch (GPT-2 Architecture)
+Online Voting System
+ HSC - 97.6 %
+SSLC - 92.6%
+BTech -AI & DS
+CGPA: 8.4 *
+HTML, CSS, JavaScript
+Node.js
+React.js
+TensorFlow
+Deep Learning and Machine Learning
+techniques
+Data Science
+C++, Python, Java
+Data Structures and Algorithms (DSA)
+Object-Oriented Programming (OOP)
+SQLSboa School and Junior College      2022
+Sri venkateshwara college of           2026
+En
+---
+gineering-Software Engineer
+Developed a comprehensive full stack application using React,
+Node.js, and Firebase as the cloud infrastructure 
+Designed and implemented a large language model (LLM)  Trained
+the model from scratch on a book dataset to enable domain specific
+text generation.
+Tensorflow for deep learing course
+    
+Web Development course         
+Comprehensive training in full stack web
+development, covering front-end, back-
+end, and database management.Master TensorFlow to build mode
+---
+ls for 
+CNNs, NLP & Time series.Voice-Activated Form Development | Larsen & Toubro (L&T)
+Role: Data Engineer InternWORK EXPERIENCE
+Developed a blockchain-based voting system utilizing Solidity and
+Hardhat, implemented with a Proof of Work consensus
+mechanism.
+Backend API development | Skill First Labs
+Role: Backend Engineer Intern
+Designed and developed backend APIs for a talent management
+system using Node.js and Swagger. Built scalable and efficient
+endpoints, ensuring seamless data flow and s
+---
+ystem integration.
+Created comprehensive API documentation to enhance usability,
+maintainability, and developer collaboration.Designed and implemented a voice-activated form system,
+enabling users to fill out forms using speech recognition. Utilized
+NLP and speech-to-text technologies to enhance accessibility and
+user experience,github.com/dArK-sEiD05
+---

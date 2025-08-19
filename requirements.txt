@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+PyPDF2
+faiss-cpu
+sentence-transformers
+google-generativeai
+python-dotenv
+nest_asyncio
+pydantic
+numpy
