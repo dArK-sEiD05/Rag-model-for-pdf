@@ -30,6 +30,7 @@ This project allows you to upload PDFs, index their content using FAISS, and que
 ```bash
     git clone https://github.com/dArK-sEiD05/Rag-model-for-pdf
     cd Rag-model-for-pdf
+```
 
 ### Install Dependencies
 
@@ -37,7 +38,7 @@ This project allows you to upload PDFs, index their content using FAISS, and que
     pip install -r requirements.txt
     Configure Environment Variables
     Create a .env file in the project root and add your Gemini API key:
-
+```
 
 
 ▶️ Run the App
@@ -46,10 +47,11 @@ Start the FastAPI server:
 ```bash
     python main.py
     Access the app at: http://127.0.0.1:8000
-
+```
 
 
 ##📌 API Endpoints
+
 🏠 Home
 #GET /
 
