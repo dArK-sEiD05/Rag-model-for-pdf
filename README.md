@@ -28,26 +28,24 @@ This project allows you to upload PDFs, index their content using FAISS, and que
 
 ---
 ```bash
-git clone https://github.com/yourusername/pdf-rag-gemini.git
-cd Rag-model-for-pdf
+    git clone https://github.com/dArK-sEiD05/Rag-model-for-pdf
+    cd Rag-model-for-pdf
 
 ### Install Dependencies
 
 ```bash
-pip install -r requirements.txt
-3️⃣ Configure Environment Variables
-Create a .env file in the project root and add your Gemini API key:
+    pip install -r requirements.txt
+    Configure Environment Variables
+    Create a .env file in the project root and add your Gemini API key:
 
-# Set your api key
-```bash
-GEMINI_API_KEY=your-gemini-api-key
+
 
 ▶️ Run the App
 Start the FastAPI server:
 
 ```bash
-python main.py
-Access the app at: http://127.0.0.1:8000
+    python main.py
+    Access the app at: http://127.0.0.1:8000
 
 
 
@@ -62,7 +60,7 @@ Returns: A welcome message.
 
 Description: Upload a .pdf file.
 
-Request Body: Use the file upload form in the interactive docs.
+Request Body: Use the file upload form in post man.
 
 Example Response:
 
