@@ -51,15 +51,15 @@ Start the FastAPI server:
 ```
 
 
-## 📌 API Endpoints
+# 📌 API Endpoints
 
-🏠 Home
-# GET /
+## 🏠 Home
+### GET /
 
 Returns: A welcome message.
 
-📤 Upload PDF
-# POST /upload_pdf/
+## 📤 Upload PDF
+### POST /upload_pdf/
 
 Description: Upload a .pdf file.
 
@@ -78,8 +78,8 @@ Example Response:
 ![uploading](api_calls/upload_pdf.png)
 
 
-🔎 Query PDF
-# POST /query/
+## 🔎 Query PDF
+### POST /query/
 
 Description: Query the processed PDF for an answer.
 
