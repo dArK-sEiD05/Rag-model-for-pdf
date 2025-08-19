@@ -27,6 +27,7 @@ This project allows you to upload PDFs, index their content using FAISS, and que
 - [Uvicorn](https://www.uvicorn.org/)
 
 ---
+### Clone repository
 ```bash
     git clone https://github.com/dArK-sEiD05/Rag-model-for-pdf
     cd Rag-model-for-pdf
@@ -50,15 +51,15 @@ Start the FastAPI server:
 ```
 
 
-##📌 API Endpoints
+## 📌 API Endpoints
 
 🏠 Home
-#GET /
+# GET /
 
 Returns: A welcome message.
 
 📤 Upload PDF
-#POST /upload_pdf/
+# POST /upload_pdf/
 
 Description: Upload a .pdf file.
 
@@ -66,30 +67,34 @@ Request Body: Use the file upload form in post man.
 
 Example Response:
 
-JSON
+```bash
 
 {
   "message": "PDF sample.pdf processed successfully",
   "chunk_count": 42
 }
+
+```
 ![uploading](api_calls/upload_pdf.png)
 
+
 🔎 Query PDF
-#POST /query/
+# POST /query/
 
 Description: Query the processed PDF for an answer.
 
 Request Body:
 
-JSON
+```bash
 
 {
   "query": "What is the main conclusion?",
   "top_k": 3
 }
+```
 Example Response:
 
-JSON
+```bash
 
 {
   "query": "What is the main conclusion?",
@@ -97,4 +102,5 @@ JSON
   "relevant_chunks": ["chunk 1 text", "chunk 2 text", "chunk 3 text"],
   "distances": [0.25, 0.32, 0.41]
 }
+```
 ![querying](api_calls/query.png)
